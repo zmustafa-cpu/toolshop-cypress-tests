@@ -95,3 +95,6 @@ Given more time and a stable test environment, the following areas would be prio
 
   Some helper methods were implemented to demonstrate intended reuse and extension of coverage; not all are exercised due to time-boxing of the task.
 
+
+  Please see Bug.md for some of the bugs I found
+
