@@ -1,0 +1,24 @@
+{
+  "name": "practisetest",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:main": "cross-env BASE_URL=https://practicesoftwaretesting.com API_BASE_URL=https://api.practicesoftwaretesting.com cypress run",
+    "cy:run:bugs": "cross-env BASE_URL=https://with-bugs.practicesoftwaretesting.com API_BASE_URL=https://api-with-bugs.practicesoftwaretesting.com cypress run",
+    "cy:open:main": "cross-env BASE_URL=https://practicesoftwaretesting.com cypress open",
+    "cy:open:bugs": "cross-env BASE_URL=https://with-bugs.practicesoftwaretesting.com cypress open"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^25.0.2",
+    "cross-env": "^10.1.0",
+    "cypress": "^13.17.0",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "jane": {
+    "firstName": "Jane",
+    "email": "customer@practicesoftwaretesting.com",
+    "password": "welcome01"
+  },
+  "john": {
+    "firstName": "John",
+    "email": "admin@practicesoftwaretesting.com",
+    "password": "welcome01"
+  },
+  "jack": {
+    "firstName": "Jack",
+    "email": "customer2@practicesoftwaretesting.com",
+    "password": "welcome01"
+  },
+  "bob": {
+    "firstName": "Bob",
+    "email": "customer3@practicesoftwaretesting.com",
+    "password": "pass123"
+  }
+}

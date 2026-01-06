@@ -1,0 +1,23 @@
+{
+  "shipping": {
+    "firstName": "Jane",
+    "lastName": "Doe",
+    "address": "1 Test Street",
+    "city": "London",
+    "state": "London",
+    "postcode": "SW1A 1AA",
+    "country": "United Kingdom"
+  },
+  "payment": {
+    "valid": {
+      "cardNumber": "4111111111111111",
+      "expiry": "12/30",
+      "cvc": "123"
+    },
+    "invalid": {
+      "cardNumber": "4000000000000002",
+      "expiry": "01/20",
+      "cvc": "000"
+    }
+  }
+}
